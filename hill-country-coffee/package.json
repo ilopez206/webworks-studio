@@ -1,0 +1,29 @@
+{
+  "name": "hill-country-coffee",
+  "version": "1.0.0",
+  "description": "This folder is the **single continuing client project** for the final WebWorks Studio sprints.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "install": "^0.13.0",
+    "npm": "^9.6.2",
+    "preline": "^5.1.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.11"
+  }
+}
