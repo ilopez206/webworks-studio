@@ -42,10 +42,6 @@ img {
   height: auto;
 }
 
-a {
-  color: var(--accent);
-}
-
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
