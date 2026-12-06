@@ -157,10 +157,13 @@ h1 {
 
 .aboutButton {
   background-color: #2f6f66;
-  color: var(--soft);
   font-size: 1.5rem;
   padding: 0.5rem;
   border-radius: 1rem;
+}
+
+.aboutButton a {
+  color: var(--soft);
 }
 
 /*
