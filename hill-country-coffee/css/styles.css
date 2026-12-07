@@ -102,6 +102,7 @@ textarea:focus-visible {
 .nav-list a {
   font-weight: 700;
   text-decoration: none;
+  color: var(--accent);
 }
 
 .hero {
@@ -160,6 +161,18 @@ h1 {
 
 .aboutButton a {
   color: var(--soft);
+}
+
+.menuHeader {
+  color: var(--accent);
+}
+
+.articleHeader {
+  color: var(--accent);
+}
+
+.aboutHeaders {
+  color: var(--accent);
 }
 
 /*
