@@ -159,7 +159,18 @@ h1 {
   border-radius: 1rem;
 }
 
+.visitButton {
+  background-color: #2f6f66;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+  border-radius: 1rem;
+}
+
 .aboutButton a {
+  color: var(--soft);
+}
+
+.visitButton a {
   color: var(--soft);
 }
 
@@ -173,6 +184,14 @@ h1 {
 
 .aboutHeaders {
   color: var(--accent);
+}
+
+.locationBox {
+  background-color: #2f6f66;
+  font-size: 1.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  color: var(--soft);
 }
 
 /*
