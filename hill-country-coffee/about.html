@@ -11,6 +11,10 @@
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/output.css" />
     <script src="js/script.js" defer></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"
+    ></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -18,32 +22,24 @@
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="index.html">Hill Country Coffee</a>
-
-        <!--
-      TODO: Build the approved responsive primary navigation from your Week 13 plan.
-      Use clear labels and preserve keyboard access.
-      -->
         <nav aria-label="Primary navigation">
           <ul class="nav-list">
             <li><a href="index.html" aria-current="page">Home</a></li>
             <li>
               <a href="menu.html" aria-current="page">Menu</a>
             </li>
+            <li>
+              <a href="visit.html" aria-current="page">Visit</a>
+            </li>
             <li><a href="about.html" aria-current="page">About</a></li>
-            <!-- Add only MVP destinations approved in Week 13. -->
           </ul>
         </nav>
       </div>
     </header>
 
     <main id="main-content">
-      <!--
-    TODO: Build the homepage from your approved Week 13 desktop/mobile interface direction.
-    Use approved Hill Country Coffee content only.
-    -->
-
       <section class="hero">
-           <div class="container grid xl:grid-cols-1 md:grid-cols-1 sm:grid-cols-1">
+           <div class="container grid xl:grid-cols-1 md:grid-cols-1 sm:grid-cols-1 text-[#334e5c]">
             <h1 class="aboutHeaders pb-4 font-semibold">About Hill Country Coffee</h1>
            <div>
             <p class="text-2xl py-4">Hill Country Coffee brings thoughtfully prepared coffee and an easygoing café experience to Central Texas.</p>
